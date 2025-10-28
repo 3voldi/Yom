@@ -17,16 +17,16 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61572521820788",
-    "61551417118451"
+    "61580333625022",
+    "61568791604271"
   ],
   "whiteListMode": {
     "enable": false,
     "whiteListIds": [],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "𝗔𝗡𝗢𝗧𝗛𝗘𝗥-𝗠𝗘 ✨",
-  "prefix": "€",
+  "nickNameBot": "۝𝐶ℎ𝑟𝑖𝑠𝑡𝑢𝑠 𝐵𝑜𝑡۝",
+  "prefix": "-",
   "database": {
     "type": "sqlite",
     "uriMongodb": "",
